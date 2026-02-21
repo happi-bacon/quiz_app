@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>{{ question }}</h2>
+
+    <form method="POST">
+        {% for ans in answers_list %}
+            <div>
+                <input type="radio" name="ans_text" value="{{ ans }}" required>
+                {{ ans }}
+            </div>
+        {% endfor %}
+
+        <input type="hidden" name="q_id" value="{{ quest_id }}">
+        <button type="submit">Next</button>
+    </form>
+</div>
+</body>
+</html>

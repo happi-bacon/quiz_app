@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Quiz Finished</h1>
+
+    <p>You got <strong>{{ right }}</strong> out of <strong>{{ total }}</strong> correct.</p>
+    <p>Score: {{ percentage }}%</p>
+
+    <a href="{{ url_for('index') }}">
+        <button>Try Again</button>
+    </a>
+</div>
+</body>
+</html>

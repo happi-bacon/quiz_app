@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select Quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Select a Quiz</h1>
+
+    <form method="POST">
+        <select name="quiz" required>
+            {% for quiz in q_list %}
+                <option value="{{ quiz[0] }}">{{ quiz[1] }}</option>
+            {% endfor %}
+        </select>
+
+        <button type="submit">Start Quiz</button>
+    </form>
+</div>
+</body>
+</html>
